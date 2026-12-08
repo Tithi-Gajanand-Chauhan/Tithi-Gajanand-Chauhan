@@ -94,13 +94,6 @@ A collaborative movie recommendation platform that combines users' preferences t
 
 ---
 
-# 📊 GitHub Stats
-
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Tithi-Gajanand-Chauhan&theme=dark)
-
----
-
 <div align="center">
   <i>Always learning, building, and improving.</i>
 </div>
